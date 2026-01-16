@@ -4,7 +4,6 @@ export const extractTextFromFile = async (
   file: File,
   onProgress: (progress: number) => void
 ): Promise<string> => {
-  // We cannot track exact server-side progress, so we simulate a smooth loader
   let currentProgress = 0;
   const progressInterval = setInterval(() => {
     currentProgress += (90 - currentProgress) * 0.1;
