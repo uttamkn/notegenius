@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# NoteCraft
 
-# Run and deploy your AI Studio app
+## Problem statement
 
-This contains everything you need to run your app locally.
+Students and professionals often capture notes as photos or PDFs, but turning those raw notes into usable study material (summaries, key terms, flashcards, and structured guides) is time-consuming and inconsistent.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1RnfMs52_jhqyL86UIPDqWbZHuNDOnUdS
+## Objective
 
-## Run Locally
+Build a simple web app where you can upload handwritten notes or PDFs and instantly get structured study material that is easier to review and learn from.
 
-**Prerequisites:**  Node.js
+## Innovation / Use of AI tools
 
+NoteCraft uses AI to automate the “from notes to learning” workflow:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **Document understanding (OCR + transcription)**: Extracts text from uploaded images/PDFs.
+- **Study material generation**: Uses Gemini to organize extracted text into a structured study guide (summaries, key points, and learning-friendly formatting).
+- **Resource discovery (Serper.dev search)**: Finds relevant videos and web resources for the same topic, so you can explore beyond the generated guide.
+
+## Run locally
+
+- **Prerequisites**: Node.js
+- **Steps**:
+  1. Install dependencies: `npm install`
+  2. Add required keys to `.env.local`
+  3. Start the app: `npm run dev`
